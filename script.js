@@ -12,10 +12,11 @@ function makeList() {
         return
     }
 
- let list = ""
-  if (days > 10) {
+    let list = ""
+
+    if (days > 10) {
         list += "<p>This is a long trip so pack extra!</p>"
-  }
+    }
 
     list += "<h3>Trip to " + destination + "</h3>"
 
@@ -38,7 +39,7 @@ function makeList() {
     }
 
     if (weather == "Rainy") {
-     list += "- umbrella<br>"
+        list += "- umbrella<br>"
         list += "- raincoat<br>"
     }
 
@@ -62,12 +63,13 @@ function makeList() {
     list += "- backup cash<br>"
 
     list += "<br><b>Activity Items</b><br>"
-  if (activity == "Beach") {
+
+    if (activity == "Beach") {
         list += "- sunscreen<br>"
         list += "- sunglasses<br>"
         list += "- beach towel<br>"
         list += "- swimwear<br>"
-  }
+    }
 
     if (activity == "Hiking") {
         list += "- water bottle<br>"
@@ -160,16 +162,16 @@ function makeList() {
 
 function saveTrip() {
 
- let currentResult = document.getElementById("result").innerHTML
+    let currentResult = document.getElementById("result").innerHTML
 
     if (currentResult == "") {
- alert("Generate a packing list first")
+        alert("Generate a packing list first")
         return
     }
 
     let oldTrips = localStorage.getItem("myTrips")
 
-    if (oldTrips == null){
+    if (oldTrips == null) {
         oldTrips = []
     } else {
         oldTrips = JSON.parse(oldTrips)
