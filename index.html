@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Packing System</title>
+    <link rel=""stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <h1>Smart Packing System</h1>
+
+    <div class="box">
+
+        <p>Destination</p>
+        <input id="destination" placeholder="Example: Japan">
+
+        <p>Trip Days</p>
+        <input id="days" type="number" placeholder="Example: 7">
+
+        <p>Weather</p>
+        <select id="weather">
+            <option>Hot</option>
+            <option>Cold</option>
+            <option>Rainy</option>
+        </select>
+
+        <p>Activity</p>
+        <select id="activity">
+            <option>Normal</option>
+            <option>Beach</option>
+            <option>Hiking</option>
+         <option>Photography</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="makeList()">Generate List</button>
+
+    </div>
+
+    <div id="result"></div>
+
+    <div id="saveArea" style="display:none; text-align:center; margin:10px auto; width:350px;">
+        <button onclick="saveTrip()">Save This Trip</button>
+    </div>
+
+    <div id="savedTrips"></div>
+
+    <script src="travelData.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
